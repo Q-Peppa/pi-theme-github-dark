@@ -1,0 +1,11 @@
+{
+  "name": "pi-theme-github-dark",
+  "version": "1.0.0",
+  "description": "GitHub Dark 风格主题 for Pi",
+  "keywords": ["pi-package", "pi-theme", "github-dark"],
+  "author": "Q-Peppa",
+  "license": "MIT",
+  "pi": {
+    "themes": ["./themes"]
+  }
+}
