@@ -6,6 +6,7 @@
   "author": "Q-Peppa",
   "license": "MIT",
   "pi": {
-    "themes": ["./themes"]
+    "themes": ["./themes"],
+    "image": "https://raw.githubusercontent.com/Q-Peppa/pi-theme-github-dark/main/screenshot.png"
   }
 }
